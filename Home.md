@@ -27,6 +27,6 @@ STypeS takes three inputs:
 
 In order to execute the NDL-rewriting algorithm we need to use and execute the jar created above: java -cp stypes-assembly-1.1.0.jar (CQ) (GML) (O)
 
-## Flatten experimentation
+## [Flatten](https://github.com/srapisarda/stypes/wiki/Flatten)
 Optimisation by Flatten the rewriting structure.
 
