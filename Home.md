@@ -1,5 +1,32 @@
 Welcome to the stypes wiki!
 
+# STypeS
 
-Optimisation bu Flatten the rewriting structure.
+Nonrecursive Datalog Rewriter for Linear TGDs and Conjunctive Queries
+
+STypeS algorithm is based on the article Optimal Nonrecursive Datalog Rewritings of Linear TGDs and Bounded (Hyper)Tree-Width Queries
+
+STypeS rewrites ontology-mediated (OMQ) queries to equivalent nonrecursive datalog queries (NDL)
+
+STypeS produces polynomial-size rewritings whenever the treewidth of the input CQs and the size of the chase for the ontology atoms are bounded; moreover, the rewriting can be constructed and executed in LogCFL, which is optimal in order to be evaluated in a high parallelizable environment as Apache Flink.
+
+In order to execute STypeS in the local environment, it is necessary to build the application by including all the dependencies. From the terminal command line execute the following:
+
+git clone https://github.com/srapisarda/stypes.git
+cd stypes
+sbt 'set test in assembly := {}' clean assembly 
+
+The command above will create a jar file in "./target/scala-2.12/stypes-assembly-1.1.0.jar"
+
+STypeS takes three inputs:
+* an ontology O, which is a set of linear tgds of the form: ∀X γ(X) → ∃Y γ′(X′, Y), where γ and γ′ are conjunction of atoms. A tgd is linear if γ(X) is a single atom.
+* a conjunctive query (CQ) q of the form ∃y φ(x, y), where φ is a conjunction of atoms P(z) with predicate symbols from Σ and z ⊆ x ∪ y
+    the CQ's tree decomposition (T, λ) in a standard GML form. A tree decomposition of a CQ q with variables var(q) is a pair (T, λ) of an (undirected) tree T = (V, E) and λ: V → 2^[var(q)] such that
+        for any atom P(z) ∈ q, there exists v ∈ V with z ⊆ λ(v);
+        for any variable z in q, the set of vertices {v ∈ V | z ∈ λ(v)} is connected in T.
+
+In order to execute the NDL-rewriting algorithm we need to use and execute the jar created above: java -cp stypes-assembly-1.1.0.jar (CQ) (GML) (O)
+
+
+Optimisation by Flatten the rewriting structure.
 
