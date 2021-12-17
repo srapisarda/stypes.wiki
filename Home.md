@@ -8,7 +8,7 @@ Nonrecursive Datalog Rewriter for Linear TGDs and Conjunctive Queries
 
 STypeS rewrites ontology-mediated (OMQ) queries to equivalent nonrecursive datalog queries (NDL)
 
-STypeS produces polynomial-size rewritings whenever the treewidth of the input CQs and the size of the chase for the ontology atoms are bounded; moreover, the rewriting can be constructed and executed in LogCFL, which is optimal in order to be evaluated in a high parallelizable environment as Apache Flink.
+STypeS produces polynomial-size rewritings whenever the treewidth of the input CQs and the size of the chase for the ontology atoms are bounded; moreover, the rewriting can be constructed and executed in [LogCFL](https://en.wikipedia.org/wiki/LOGCFL), which is optimal in order to be evaluated in a high parallelisable environment as Apache Flink.
 
 In order to execute STypeS in the local environment, it is necessary to build the application by including all the dependencies. From the terminal command line execute the following:
 
@@ -25,7 +25,7 @@ STypeS takes three inputs:
 > * for any atom P(z) ∈ q, there exists v ∈ V with z ⊆ λ(v);
 > * for any variable z in q, the set of vertices {v ∈ V | z ∈ λ(v)} is connected in T.
 
-In order to execute the NDL-rewriting algorithm we need to use and execute the jar created above: java -cp stypes-assembly-1.1.0.jar (CQ) (GML) (O)
+To execute the NDL-rewriting algorithm, we need to use and run the jar created above: java -cp stypes-assembly-1.1.0.jar (CQ) (GML) (O)
 
 ## [Flatten](https://github.com/srapisarda/stypes/wiki/Flatten)
 Optimisation by Flatten the rewriting structure.
