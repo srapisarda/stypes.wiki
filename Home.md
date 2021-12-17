@@ -4,7 +4,7 @@ Welcome to the stypes wiki!
 
 Nonrecursive Datalog Rewriter for Linear TGDs and Conjunctive Queries
 
-STypeS algorithm is based on the article Optimal Nonrecursive Datalog Rewritings of Linear TGDs and Bounded (Hyper)Tree-Width Queries
+[STypes](https://github.com/srapisarda/stypes) algorithm is described int the article [STypeS: Nonrecursive Datalog Rewriter for Linear TGDs and Conjunctive Queries](https://www.dcs.bbk.ac.uk/~srapis01/docs/ODBASE18.pdf)
 
 STypeS rewrites ontology-mediated (OMQ) queries to equivalent nonrecursive datalog queries (NDL)
 
