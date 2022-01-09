@@ -31,9 +31,17 @@ To execute the NDL-rewriting algorithm, we need to use and run the jar created a
 Optimisation by Flatten the rewriting structure.
 
 ### [q22](https://github.com/srapisarda/stypes/tree/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22) 
-Evaluations job performance ressuts:
-* [q22 without flatten](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/q22-rew_test_eval.csv) 
-* [q22 flatten by removing p3](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p3/q22_flatten_p3_eval.csv)
-* [q22 flatten by removing p12](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p12/q22-rew_test.dlp_rew_p12_eval.csv)
+* q22  without flatten
+  * [NDL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/q22-rew_test.dlp)
+  * [SQL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/q22-rew_test.sql) 
+  * [evaluation job performances](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/q22-rew_test_eval.csv) 
+* q22 flatten by removing p3 
+  * [NDL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p3/q22-rew_test.dlp_rew_p3.dlp)
+  * [SQL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p3/q22_flatten_p3.sql)
+  * [evaluation job performances](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p3/q22_flatten_p3_eval.csv)
+* q22 flatten by removing p12
+  * [NDL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p12/q22-rew_test.dlp_rew_p12.dlp)
+  * [SQL](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p12/q22-rew_test.dlp_rew_p12.sql) 
+  * [evaluation job performances](https://github.com/srapisarda/stypes/blob/flatten_NDL_structure_experiments/src/test/resources/rewriting/flatten/q22/p12/q22-rew_test.dlp_rew_p12_eval.csv)
 
 
